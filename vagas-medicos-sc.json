@@ -53,10 +53,25 @@
     "cidade": "Florianópolis",
     "uf": "SC",
     "modalidade": "Conforme edital",
-    "resumo": "6592837\" class=\"sppb-column\" > PSS Nº 049/2026/SES Informações Gerais Vagas: Médico Local: Grande Florianópolis Inscrições: 02/12/2026 até 15/12/2026. Processo Seletivo Simplificado 049/2026/SES, de contratação de pessoal, por prazo determinado, para atuar nas Unidades... <img src=\"/images/thumbnails/mod_minifrontpage/8690_274_default.jpg\" width=\"80\" height",
+    "resumo": "Informações Gerais Vagas: Médico Local: Mafra Inscrições: 07/12/2026 até 18/12/2026. Processo Seletivo Simplificado 050/2026/SES, de contratação de pessoal, por prazo determinado, para atuar nas Unidades da Secretaria... PSS Nº 049/2026/SES Informações Gerais Vagas: Médico Local: Grande Florianópolis Inscrições: 02/12/2026 até 15/12/2026. Processo Seletivo Simplificado 049/2026/SES, de contratação de pessoal, por pra",
     "link": "https://www.saude.sc.gov.br/index.php/pt/component/content/article/pss-no-049-2026-ses?catid=136&Itemid=101",
-    "prazo": "15/12/2026",
-    "data_fim": "2026-12-15",
+    "prazo": "18/12/2026",
+    "data_fim": "2026-12-18",
+    "atualizado_em": "2026-12-07"
+  },
+  {
+    "id_origem": "https://www.saude.sc.gov.br/index.php/pt/component/content/article/pss-no-050-2026-ses?catid=136&Itemid=101",
+    "fonte_automatica": "SES/SC",
+    "titulo": "PSS Nº 050/2026/SES",
+    "especialidade": "Medicina",
+    "instituicao": "Secretaria de Estado da Saúde de Santa Catarina",
+    "cidade": "Mafra",
+    "uf": "SC",
+    "modalidade": "Conforme edital",
+    "resumo": "6592837\" class=\"sppb-column\" > PSS Nº 050/2026/SES Informações Gerais Vagas: Médico Local: Mafra Inscrições: 07/12/2026 até 18/12/2026. Processo Seletivo Simplificado 050/2026/SES, de contratação de pessoal, por prazo determinado, para atuar nas Unidades da Secretaria... <img src=\"/images/thumbnails/mod_minifrontpage/8709_274_default.jpg\" width=\"80\" height=",
+    "link": "https://www.saude.sc.gov.br/index.php/pt/component/content/article/pss-no-050-2026-ses?catid=136&Itemid=101",
+    "prazo": "18/12/2026",
+    "data_fim": "2026-12-18",
     "atualizado_em": "2026-12-07"
   }
 ]
